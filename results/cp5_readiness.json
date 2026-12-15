@@ -20,7 +20,7 @@
       "fixed": 17,
       "broken": 0
     },
-    "mcnemar_p": 1.52587890625e-05
+    "mcnemar_p": 1.5e-05
   },
   "gate": {
     "decision": "HOLD",
