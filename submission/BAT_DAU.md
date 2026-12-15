@@ -36,11 +36,11 @@ MSHV gốc `2A202603819`; CLI đề bài bỏ ký tự không phải số thành
 - Kỹ thuật: 141 test gốc +34 test bổ sung đạt; public D=70/70, cổng kỹ thuật READY. Không tự nhận điểm bộ ẩn, điểm coach hay bonus.
 - Hồ sơ được chốt theo yêu cầu nộp cá nhân. Checker gốc còn báo đúng một điều kiện nhóm ≥3 thành viên; báo cáo giữ kết quả này để coach đánh giá hình thức cá nhân.
 - Video dự phòng có file cục bộ và URL GitHub ghim tag bài nộp trong DEMO_SCRIPT; repo đã Public để coach mở xem.
-- Repo riêng: https://github.com/griin-03/K5-L3-Track3-DAY28-LeThanhTung-CapstoneProduct. Source, video và tag đã push lên origin; upstream giữ nguyên repo đề. Repo đã Public sau xác nhận của học viên về công khai họ tên/mã học viên. Chưa nộp LMS.
+- Repo riêng: https://github.com/griin-03/K5-L3-Track3-DAY28-LeThanhTung-2A202603819-CapstoneProduct. Source, video và tag đã push lên origin; upstream giữ nguyên repo đề. Repo đã Public sau xác nhận của học viên về công khai họ tên/mã học viên. Chưa nộp LMS.
 - Tag `quyloi-d28` giữ baseline trước sửa, `pre-st2-d28` giữ bản an toàn trước mở rộng. Tag `nop-d28` chốt bản nộp cá nhân theo chỉ đạo của học viên; tag không đồng nghĩa checker nhóm đã đạt. Thông tin để nộp: [NOP_BAI.md](NOP_BAI.md).
 
 Không dùng `git add .` tại thư mục VinAssess cha để tránh đưa hồ sơ cá nhân/PDF/CCCD vào repo lab. Bản lab là repository riêng, chỉ chứa mã giả lập và hồ sơ bài này.
 
 ## Bản ZIP bàn giao
 
-ZIP có source cùng `HISTORY.bundle` để giữ lịch sử commit/tag, không chứa thư mục .git hoặc môi trường ảo. Muốn phục hồi repository từ bản ZIP, chạy `git clone HISTORY.bundle day28-restored` rồi vào thư mục mới. Sau khi clone bundle, đổi origin sang repo GitHub của học viên bằng `git remote set-url origin https://github.com/griin-03/K5-L3-Track3-DAY28-LeThanhTung-CapstoneProduct.git`. Repo đã Public để coach mở link.
+ZIP có source cùng `HISTORY.bundle` để giữ lịch sử commit/tag, không chứa thư mục .git hoặc môi trường ảo. Muốn phục hồi repository từ bản ZIP, chạy `git clone HISTORY.bundle day28-restored` rồi vào thư mục mới. Sau khi clone bundle, đổi origin sang repo GitHub của học viên bằng `git remote set-url origin https://github.com/griin-03/K5-L3-Track3-DAY28-LeThanhTung-2A202603819-CapstoneProduct.git`. Repo đã Public để coach mở link.

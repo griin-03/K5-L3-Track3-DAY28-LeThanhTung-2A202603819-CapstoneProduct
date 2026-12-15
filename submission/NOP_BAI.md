@@ -4,8 +4,8 @@
 - **Mã học viên:** `2A202603819`.
 - **Lớp:** L3B · Track 3 · Day 28 · Capstone Product.
 - **Hình thức:** cá nhân, một học viên phụ trách P1–P5, có khai báo trợ giúp AI.
-- **Repo Public:** https://github.com/griin-03/K5-L3-Track3-DAY28-LeThanhTung-CapstoneProduct
-- **Mốc bài nộp:** [tag nop-d28](https://github.com/griin-03/K5-L3-Track3-DAY28-LeThanhTung-CapstoneProduct/tree/nop-d28).
+- **Repo Public:** https://github.com/griin-03/K5-L3-Track3-DAY28-LeThanhTung-2A202603819-CapstoneProduct
+- **Mốc bài nộp:** [tag nop-d28](https://github.com/griin-03/K5-L3-Track3-DAY28-LeThanhTung-2A202603819-CapstoneProduct/tree/nop-d28).
 
 ## Hồ sơ để chấm
 
@@ -16,7 +16,7 @@
 | Hồ sơ sẵn sàng, giới hạn và rollback | [READINESS.md](READINESS.md) |
 | Mở rộng ST2 | [STRETCH.md](STRETCH.md), `results/stretch_st2.json` |
 | Kịch bản năm nhịp | [DEMO_SCRIPT.md](DEMO_SCRIPT.md) |
-| Video minh họa 3 phút | [MP4 tại tag bài nộp](https://github.com/griin-03/K5-L3-Track3-DAY28-LeThanhTung-CapstoneProduct/blob/nop-d28/submission/DEMO_BACKUP.mp4) |
+| Video minh họa 3 phút | [MP4 tại tag bài nộp](https://github.com/griin-03/K5-L3-Track3-DAY28-LeThanhTung-2A202603819-CapstoneProduct/blob/nop-d28/submission/DEMO_BACKUP.mp4) |
 | Khai báo AI | [AI_USAGE.md](AI_USAGE.md) |
 | Kết quả kiểm chứng | [validation/integrity.json](validation/integrity.json), [pytest](validation/pytest.txt), [máy chấm công khai](validation/public_evaluate.txt), [submit-check gốc](validation/submit_check.txt) |
 
