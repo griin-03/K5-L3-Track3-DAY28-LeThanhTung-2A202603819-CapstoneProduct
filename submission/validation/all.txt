@@ -1,0 +1,6 @@
+ĐẠT      CP1 contracts
+ĐẠT      CP2 full chain
+ĐẠT      CP3 attribution
+ĐẠT      CP4 compare
+         Cổng sẵn sàng: READY  bị chặn: không
+ĐẠT      CP5 readiness

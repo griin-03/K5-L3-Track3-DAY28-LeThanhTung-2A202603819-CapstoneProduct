@@ -1,0 +1,5 @@
+ĐẠT      Python 3.10–3.13
+ĐẠT      pytest
+ĐẠT      TEAM.txt
+ĐẠT      data/my_slice
+ĐẠT      slice khớp TEAM.txt

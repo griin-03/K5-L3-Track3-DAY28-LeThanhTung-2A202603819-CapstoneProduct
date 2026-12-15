@@ -1,0 +1,16 @@
+{
+  "frozen_changed": [],
+  "manifest": "8478ba4bd5bf3e2de36ce85fc2a4d66397860917e98b41f8540e5eb721ba0036",
+  "manifest_equal": true,
+  "status": {
+    "preflight": 0,
+    "all": 0,
+    "pytest": 0,
+    "public_evaluate": 0,
+    "st2": 0,
+    "individual_slice": 0,
+    "submit_check": 1
+  },
+  "product_reads_gold": false,
+  "scope": "Local offline public tests; not hidden evaluation or coach review"
+}

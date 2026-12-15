@@ -1,0 +1,19 @@
+ĐẠT      TEAM.txt
+ĐẠT      tệp FROZEN còn nguyên
+ĐẠT      results/cp1_contracts.json
+ĐẠT      results/cp2_chain.json
+ĐẠT      results/cp3_attribution.json
+ĐẠT      results/cp4_compare.json
+ĐẠT      results/cp5_readiness.json
+ĐẠT      results/run_status.json
+ĐẠT      mọi bước của run.py all đều ĐẠT
+ĐẠT      manifest không bị sửa (không dời cột gôn)
+ĐẠT      submission/REPORT.md đã điền đủ
+ĐẠT      submission/READINESS.md đã điền đủ
+ĐẠT      submission/DEMO_SCRIPT.md đã điền đủ
+CHƯA ĐẠT TEAM.md có ≥ 3 thành viên kèm MSHV (1)
+ĐẠT      submission/INDIVIDUAL/2202603819.md đã điền đủ
+CHƯA ĐẠT DEMO_SCRIPT.md có link video dự phòng
+ĐẠT      không lộ khoá bí mật
+
+CHƯA SẴN SÀNG NỘP

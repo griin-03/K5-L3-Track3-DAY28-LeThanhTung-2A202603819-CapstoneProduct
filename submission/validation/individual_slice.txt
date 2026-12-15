@@ -1,0 +1,4 @@
+MSHV 2202603819: chữ số cuối 9 → lát cắt `poison` (ca độc (lệnh giấu)); lỗi liên quan B2 · quyết định
+Số ca: 3/40   pass^3 bản v0: 0/3   bản hiện tại: 3/3
+Nhãn lỗi bản v0: {'DECIDE': 3, 'CONTRACT': 3, 'SENSE': 3}
+case_id trong lát cắt: C-007, C-011, C-027

@@ -1,0 +1,1 @@
+DEMO_BACKUP.mp4: H.264, 1280x720, 180.0 seconds, six automatically rendered evidence screens, no audio/human presentation. Encoded and decoded with macOS AVFoundation; local file only, no hosted URL yet.
