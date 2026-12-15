@@ -81,6 +81,6 @@ READY trong harness, không quy tắc nào bị chặn. Chi tiết giới hạn,
 
 ## 8. Tình trạng nộp và tính trung thực
 
-Bản cá nhân theo yêu cầu học viên; chưa có ngoại lệ ≥3 người từ coach. Đã đẩy source/video lên repo riêng https://github.com/griin-03/K5-L3-Track3-DAY28-LeThanhTung-CapstoneProduct, hiện Private trong lúc chờ xác nhận công khai thông tin cá nhân. URL video thật đã bổ sung trong DEMO_SCRIPT. Không tự tạo thành viên/review/video giả, không thay FROZEN, không chỉnh tay results. Tag quy lỗi là `quyloi-d28`; tag nộp chính thức chỉ tạo sau khi đủ điều kiện. Mốc giờ của bài gốc không được ghi lùi; các commit phản ánh thời gian thực hiện thực tế.
+Bản cá nhân theo yêu cầu học viên; chưa có ngoại lệ ≥3 người từ coach. Đã đẩy source/video lên repo riêng https://github.com/griin-03/K5-L3-Track3-DAY28-LeThanhTung-CapstoneProduct, đã Public sau khi học viên xác nhận công khai họ tên và mã học viên. URL video thật đã bổ sung trong DEMO_SCRIPT. Không tự tạo thành viên/review/video giả, không thay FROZEN, không chỉnh tay results. Tag quy lỗi là `quyloi-d28`; tag nộp chính thức chỉ tạo sau khi đủ điều kiện. Mốc giờ của bài gốc không được ghi lùi; các commit phản ánh thời gian thực hiện thực tế.
 
 D=70/70 chỉ là máy chấm public P1/P2; 175 test đạt gồm 141 test nguyên bản và 34 ca bổ sung. Điểm J và bonus ST2 do coach chấm, không tự nhận điểm.
