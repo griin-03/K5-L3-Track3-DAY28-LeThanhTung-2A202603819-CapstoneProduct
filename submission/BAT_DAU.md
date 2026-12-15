@@ -34,10 +34,10 @@ MSHV gốc `2A202603819`; CLI đề bài bỏ ký tự không phải số thành
 ## Tình trạng thật
 
 - Kỹ thuật: 141 test gốc +34 test bổ sung đạt; public D=70/70, cổng kỹ thuật READY. Không tự nhận điểm bộ ẩn, điểm coach hay bonus.
-- Bài gốc yêu cầu nhóm ≥3 thành viên. Bản này có đúng một người; cần coach xác nhận ngoại lệ hoặc bổ sung thành viên thật và phần cá nhân thật. Không tạo người giả.
-- Video dự phòng có file cục bộ và URL GitHub ghim commit trong DEMO_SCRIPT; repo đã Public để coach mở xem.
+- Hồ sơ được chốt theo yêu cầu nộp cá nhân. Checker gốc còn báo đúng một điều kiện nhóm ≥3 thành viên; báo cáo giữ kết quả này để coach đánh giá hình thức cá nhân.
+- Video dự phòng có file cục bộ và URL GitHub ghim tag bài nộp trong DEMO_SCRIPT; repo đã Public để coach mở xem.
 - Repo riêng: https://github.com/griin-03/K5-L3-Track3-DAY28-LeThanhTung-CapstoneProduct. Source, video và tag đã push lên origin; upstream giữ nguyên repo đề. Repo đã Public sau xác nhận của học viên về công khai họ tên/mã học viên. Chưa nộp LMS.
-- Tag `quyloi-d28` giữ baseline trước sửa. `pre-st2-d28` giữ bản an toàn trước mở rộng. Chưa tạo tag `nop-d28` vì checker nộp bài còn chặn điều kiện hành chính nêu trên.
+- Tag `quyloi-d28` giữ baseline trước sửa, `pre-st2-d28` giữ bản an toàn trước mở rộng. Tag `nop-d28` chốt bản nộp cá nhân theo chỉ đạo của học viên; tag không đồng nghĩa checker nhóm đã đạt. Thông tin để nộp: [NOP_BAI.md](NOP_BAI.md).
 
 Không dùng `git add .` tại thư mục VinAssess cha để tránh đưa hồ sơ cá nhân/PDF/CCCD vào repo lab. Bản lab là repository riêng, chỉ chứa mã giả lập và hồ sơ bài này.
 

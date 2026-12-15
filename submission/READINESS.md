@@ -44,4 +44,4 @@ Người phụ trách bản cá nhân: Lê Thanh Tùng. Mục tiêu thao tác 5 
 
 `results/cp5_readiness.json`: **READY** cho sản phẩm mô phỏng, không có G0–G7 bị chặn. Bộ test công khai đạt 141 ca; thêm 34 ca biên riêng thành 175 ca. Điểm máy chấm công khai D=70/70; bộ ẩn và điểm coach chưa được chấm.
 
-Điều kiện nộp là bước riêng: bản này chỉ một học viên nên `submit-check` còn chặn yêu cầu ≥3 thành viên; video đã có URL ghim commit trong DEMO_SCRIPT và repo Public để coach truy cập. Không sửa checker, không khai tên người hoặc link video giả.
+Bản cá nhân đã được chốt tại tag `nop-d28` theo yêu cầu học viên. `submit-check` gốc còn trả exit 1 do điều kiện nhóm ≥3 thành viên, trong khi mọi kiểm tra hồ sơ còn lại đạt. Video có URL ghim tag bài nộp và repo Public để coach truy cập. Snapshot nộp giữ nguyên sự khác biệt giữa READY kỹ thuật và điều kiện nhóm, không nhận là coach đã duyệt hình thức cá nhân.

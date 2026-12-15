@@ -3,7 +3,7 @@
 - Tên: Bản thực hành cá nhân Lê Thanh Tùng.
 - Mã slice: `LTT-2A202603819` (cố định trước khi sinh dữ liệu).
 - MSHV gốc: `2A202603819`; CLI chuẩn hóa bằng bỏ ký tự không phải chữ số thành `2202603819`.
-- Học viên xác nhận làm cá nhân. Không khai thêm thành viên hoặc giả lập review chéo. Điều kiện tối thiểu 3 người của bài gốc cần coach xác nhận ngoại lệ; giữ nguyên checker.
+- Học viên xác nhận chốt bài theo hình thức cá nhân, một người đảm nhiệm P1–P5 với trợ giúp AI được khai báo. Danh sách bên dưới ghi đúng một học viên. Checker gốc được giữ nguyên; điều kiện nhóm ≥3 của đề không được coi là đã đạt.
 
 | Họ và tên | MSHV | Vai | Phần việc |
 | --- | --- | --- | --- |
