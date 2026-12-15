@@ -35,12 +35,12 @@ MSHV gốc `2A202603819`; CLI đề bài bỏ ký tự không phải số thành
 
 - Kỹ thuật: 141 test gốc +34 test bổ sung đạt; public D=70/70, cổng kỹ thuật READY. Không tự nhận điểm bộ ẩn, điểm coach hay bonus.
 - Bài gốc yêu cầu nhóm ≥3 thành viên. Bản này có đúng một người; cần coach xác nhận ngoại lệ hoặc bổ sung thành viên thật và phần cá nhân thật. Không tạo người giả.
-- Video dự phòng đã có file cục bộ, chưa có URL chia sẻ để checker nhận diện. Chỉ điền URL sau khi upload video thật.
-- Chưa tạo repo nộp trên tài khoản học viên hoặc nộp LMS. Remote `upstream` giữ repo đề; cần tạo repo được coach đọc, thêm `origin` riêng, rồi mới push.
+- Video dự phòng có file cục bộ và URL GitHub ghim commit trong DEMO_SCRIPT; repo hiện Private, coach cần quyền đọc hoặc chờ bật Public.
+- Repo riêng: https://github.com/griin-03/K5-L3-Track3-DAY28-LeThanhTung-CapstoneProduct. Source, video và tag đã push lên origin; upstream giữ nguyên repo đề. Repo Private trong lúc chờ xác nhận công khai họ tên/mã học viên. Chưa nộp LMS.
 - Tag `quyloi-d28` giữ baseline trước sửa. `pre-st2-d28` giữ bản an toàn trước mở rộng. Chưa tạo tag `nop-d28` vì checker nộp bài còn chặn điều kiện hành chính nêu trên.
 
 Không dùng `git add .` tại thư mục VinAssess cha để tránh đưa hồ sơ cá nhân/PDF/CCCD vào repo lab. Bản lab là repository riêng, chỉ chứa mã giả lập và hồ sơ bài này.
 
 ## Bản ZIP bàn giao
 
-ZIP có source cùng `HISTORY.bundle` để giữ lịch sử commit/tag, không chứa thư mục .git hoặc môi trường ảo. Muốn phục hồi repository từ bản ZIP, chạy `git clone HISTORY.bundle day28-restored` rồi vào thư mục mới. Repo upstream vẫn là nguồn đề bài; chỉ thêm origin của học viên sau khi đã tạo repo nộp phù hợp quyền truy cập của coach.
+ZIP có source cùng `HISTORY.bundle` để giữ lịch sử commit/tag, không chứa thư mục .git hoặc môi trường ảo. Muốn phục hồi repository từ bản ZIP, chạy `git clone HISTORY.bundle day28-restored` rồi vào thư mục mới. Sau khi clone bundle, đổi origin sang repo GitHub của học viên bằng `git remote set-url origin https://github.com/griin-03/K5-L3-Track3-DAY28-LeThanhTung-CapstoneProduct.git`. Coach cần quyền đọc hoặc repo phải chuyển Public.

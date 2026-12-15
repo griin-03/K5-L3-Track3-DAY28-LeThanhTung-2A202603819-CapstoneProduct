@@ -13,7 +13,7 @@
 ĐẠT      submission/DEMO_SCRIPT.md đã điền đủ
 CHƯA ĐẠT TEAM.md có ≥ 3 thành viên kèm MSHV (1)
 ĐẠT      submission/INDIVIDUAL/2202603819.md đã điền đủ
-CHƯA ĐẠT DEMO_SCRIPT.md có link video dự phòng
+ĐẠT      DEMO_SCRIPT.md có link video dự phòng
 ĐẠT      không lộ khoá bí mật
 
 CHƯA SẴN SÀNG NỘP
